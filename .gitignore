@@ -1,0 +1,17 @@
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+assets/
+artifacts/
+runs/
+*.safetensors
+*.parquet
+*.npz
+*.pt
+*.log
+.pytest_cache/

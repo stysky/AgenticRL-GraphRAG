@@ -1,0 +1,201 @@
+{
+  "copies_from_current_worktree": true,
+  "legacy_commit": "ec258f76c91d4a4e0874ba61cbc1930ac6609c91",
+  "source_git_head": "98642154a90bd7a7df7a48d09894d6bb55637e6f",
+  "sources": {
+    "src/agrag_v2/__init__.py": {
+      "original_sha256": "a7a97053da633322294108e283d566ae7c2ae48b9c529e590c68f6030a7141d8",
+      "project_path": "src/agrag_v2/__init__.py"
+    },
+    "src/agrag_v2/contracts.py": {
+      "original_sha256": "55f306961048368db3d91d7c082238c2caedb5e5aae8c35b08824fe290230c2f",
+      "project_path": "src/agrag_v2/contracts.py"
+    },
+    "src/agrag_v2/data.py": {
+      "original_sha256": "6cf468beae65b59993bf6250d52010ebf209941ae70d8fdf2489b917eeda07d7",
+      "project_path": "src/agrag_v2/data.py"
+    },
+    "src/agrag_v2/environment.py": {
+      "original_sha256": "23ceb7bce1d950a90e241f0821dcff865e983b56a28ec955cce065e35ad0572d",
+      "project_path": "src/agrag_v2/environment.py"
+    },
+    "src/agrag_v2/graph-local-v2-profile.json": {
+      "original_sha256": "826aeaf90a31b5e7b08bd026bdd9d3e2d975c01501c3a26e784e011b4cdc68f4",
+      "project_path": "src/agrag_v2/graph-local-v2-profile.json"
+    },
+    "src/agrag_v2/graph_profile.py": {
+      "original_sha256": "e082b50f8bdbf246030239b266af474a71f4dc38737a4d5b5bc7a285d1921322",
+      "project_path": "src/agrag_v2/graph_profile.py"
+    },
+    "src/agrag_v2/graph_v2.py": {
+      "original_sha256": "b9f0d9c413df348f2ff9235dc50a7cd9c6682d45e66c9a46aad5d0bafa4e392c",
+      "project_path": "src/agrag_v2/graph_v2.py"
+    },
+    "src/agrag_v2/interaction.py": {
+      "original_sha256": "a26a9f8d70a5a8ded20e9ddb57c1f42b4d2fe831fe82ba0f6778ccd618c2e808",
+      "project_path": "src/agrag_v2/interaction.py"
+    },
+    "src/agrag_v2/knowledge.py": {
+      "original_sha256": "1e0c5ab32cccc5307c3cc97aeb0cb4a42d4d255b8b02cfac6823f8f1e052c16f",
+      "project_path": "src/agrag_v2/knowledge.py"
+    },
+    "src/agrag_v2/platform.py": {
+      "original_sha256": "6ee61242a3a9d65abfcd9bb64160db300a044a22eda9bcbc5409c81e6e078e1a",
+      "project_path": "src/agrag_v2/platform.py"
+    },
+    "src/agrag_v2/prompt.txt": {
+      "original_sha256": "0ccc317d213cbfc827d2648b6a2688ee10f620f488ad5b03657a64ca0fe9adca",
+      "project_path": "src/agrag_v2/prompt.txt"
+    },
+    "src/agrag_v2/reader-prompt.txt": {
+      "original_sha256": "fab3a093e23ce9d18be1450e33c8e98eacae0e840299e1cbfa1de60e7ec60641",
+      "project_path": "src/agrag_v2/reader-prompt.txt"
+    },
+    "src/agrag_v2/reader.py": {
+      "original_sha256": "a39a33c1e736a6b66a449f189c903f807467d278a57e0867e8ee41c7354d85c3",
+      "project_path": "src/agrag_v2/reader.py"
+    },
+    "src/agrag_v2/retrieval.py": {
+      "original_sha256": "28dd57b3abe53299810ebaa6788bed57951c28d209df96a4a6d1ad7203eae465",
+      "project_path": "src/agrag_v2/retrieval.py"
+    },
+    "src/agrag_v2/runtime.py": {
+      "original_sha256": "83a20194c9cf6be416c9411deff23dd8f4f96ffc966004207b9e8af26675c8d8",
+      "project_path": "src/agrag_v2/runtime.py"
+    },
+    "src/budgeted_graphrag/_legacy/answer.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "66be1018c6723b526622344d0a224f689ef565fa2b5f9743911937bca60b654c",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/answer.py"
+    },
+    "src/budgeted_graphrag/_legacy/evidence.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "e1e4474501ea6060a6b7ae5e5bf20f755eb8323df4939e9af5ec61635001ffa3",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/evidence.py"
+    },
+    "src/budgeted_graphrag/_legacy/executor.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "283b561ee7b19b2e724c6044c9297d91e1af6b096bb2bc993836d07614c73534",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/executor.py"
+    },
+    "src/budgeted_graphrag/_legacy/expand.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "5e7eeefbad16af53b4620f0ff9c4ed1a208ec60aa14bd8c86ce7bc67d4937a75",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/expand.py"
+    },
+    "src/budgeted_graphrag/_legacy/graph.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "ab24adc34837768e201bd94fe74e75fb198de501dc9805b55001f66bd82a79c3",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/graph.py"
+    },
+    "src/budgeted_graphrag/_legacy/ids.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "28b31dba3ed73ddc13223034a45d42b33e4e28683a4cc73e2c9dec26d561c14c",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/ids.py"
+    },
+    "src/budgeted_graphrag/_legacy/plan.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "ff3649ef91a95285aad284d48c57515862ecbc98ab3d0414074b8c9e8e1c481d",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/plan.py"
+    },
+    "src/budgeted_graphrag/_legacy/plan_executor.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "589b7e1502ef0c74f49ef4c75c3b36498406bf2dfd1e360165c3403ad1bd4010",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/plan_executor.py"
+    },
+    "src/budgeted_graphrag/_legacy/prompts.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "a8f5162fd7878fc46d55ffa443178a0d1c663b877c2ec03c74412fbaa453b3e1",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/prompts.py"
+    },
+    "src/budgeted_graphrag/_legacy/reader.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "73cf361961ff39c82458a744b939fc82335ec3f9cc0ff9f1e6e80bccc99a904b",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/reader.py"
+    },
+    "src/budgeted_graphrag/_legacy/relation_match.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "f5fe1b105cce0a1dbed4aaf5c5759e98061d98743ae90107b103cc0b4f448e71",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/relation_match.py"
+    },
+    "src/budgeted_graphrag/_legacy/repair.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "87071b3086ebfa1661c5c2abc2092c61b02d2346e625aba8422fab978aeccf0c",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/repair.py"
+    },
+    "src/budgeted_graphrag/_legacy/retrieval.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "cd91de71e8bf93943eef205bce4d76156106d73c27d1fdf218307324d0d20e9d",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/retrieval.py"
+    },
+    "src/budgeted_graphrag/_legacy/schema.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "cf255910eff3766c303ae29dfea9aacf390bba505c697df750e0caadfba3535a",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/schema.py"
+    },
+    "src/budgeted_graphrag/_legacy/stopwords.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "30ab7d94633610ff8f3433a662465c832c6c1a4ca87f9c545c951e3fa8e07c5f",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/config/stopwords.py"
+    },
+    "src/budgeted_graphrag/_legacy/typed.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "fb16ce7aab4ec8a1a084bcfd393c6c56af0363de87463045bf30007efe9acd49",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/typed.py"
+    },
+    "src/budgeted_graphrag/_legacy/values.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "168624b7cde5b95d45a9332a043c5edb83057f94aeed0639abef3ef125a1eb2d",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v2/values.py"
+    },
+    "src/budgeted_graphrag/_legacy/verify.py": {
+      "adaptation": "Relative imports under the release package.",
+      "original_sha256": "305f4711201f37c8e979977c53c035b269464d732dc2fe70b9b7c4a1e4478c18",
+      "project_path": "runs/sys-2wiki-clean-search-gap-followup-six-v1/legacy/source/app/v3/verify.py"
+    },
+    "src/budgeted_graphrag/attestation.py": {
+      "adaptation": "Packed GPU Q/V identity check and reused tensor hashing.",
+      "original_sha256": "b95c14005f522457febb181090592fed629c193e691f3dce1372704c861601f6",
+      "project_path": "tools/p3grpo_worker.py"
+    },
+    "src/budgeted_graphrag/codec.py": {
+      "adaptation": "Package-local model identity path.",
+      "original_sha256": "f231f0e95a483aa3fabc38ff3f39a224d09204bf6dfaf4751f1ec8098c326bb4",
+      "project_path": "tools/p1eq_codec.py"
+    },
+    "src/budgeted_graphrag/engine_config.py": {
+      "adaptation": "The same measured GPU memory fraction and verified lexical engine settings.",
+      "original_sha256": "2e8c4a70976702eaeb7a2f49f79f2fac8266a9eb068f669678efac7472bebcc6",
+      "project_path": "tools/p1eq_worker.py"
+    },
+    "src/budgeted_graphrag/model-lock.json": {
+      "original_sha256": "752f776231adbad03fc41bbaf87cca92684f4c335a9133a795e825bb80600927",
+      "project_path": "runs/p1-eq-v1/model-lock.json"
+    },
+    "src/budgeted_graphrag/profile.py": {
+      "adaptation": "Frozen current budget and sampling plus original asset verification.",
+      "original_sha256": "f12018692c58f08234b319308e0e36e2f7ef54445c95c5d0680bc5160a18ebde",
+      "project_path": "tools/p1eq_common.py"
+    },
+    "src/budgeted_graphrag/ranking.py": {
+      "adaptation": "Original evidence filtering and ranking adapter. Packaged graph client supplies its request wire.",
+      "original_sha256": "e30d477f310719aaaee92dd6b7052422a9fac666df2bf16710bef1266f9825ff",
+      "project_path": "tools/sys_2wiki_clean_agent.py"
+    },
+    "src/budgeted_graphrag/reader_scope.py": {
+      "adaptation": "The same Reader scope and limits. A local callable replaces the subprocess wire.",
+      "original_sha256": "ed08712b2ffdf9afe97d38fa42cb21915f7c838c8add68a60dc040200a020a3a",
+      "project_path": "tools/sys_2wiki_clean_reader_bridge.py"
+    },
+    "src/budgeted_graphrag/runtime.py": {
+      "adaptation": "Only the reusable Episode runtime. The caller supplies the same frozen profile explicitly.",
+      "original_sha256": "630af31ce3f79a9bf5e52aecba0e46e8fd2977755ab09a48ab8170a42c939af5",
+      "project_path": "tools/p1mq_agent.py"
+    },
+    "src/budgeted_graphrag/workflow.py": {
+      "adaptation": "Frozen prompts and SearchReaderEpisode with package-local imports. Lab and panel staging omitted.",
+      "original_sha256": "29e8521f752d2e47f7f3e5f63867db200a591f2d7db734074e0ab9ddfceb5312",
+      "project_path": "tools/sys_2wiki_clean_search_reader.py"
+    }
+  }
+}

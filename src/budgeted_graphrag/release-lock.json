@@ -1,0 +1,75 @@
+{
+  "budget": {
+    "active": 1024,
+    "context": 16384,
+    "decisions": 3,
+    "episode": 3072,
+    "evidence": 4096,
+    "final": 1024,
+    "paragraphs": 12,
+    "searches": 2
+  },
+  "checkpoint": {
+    "batch": 165,
+    "checkpoint_sha256": "9957f8b6f1f2a44043314df6c5e07b747af2d98e1fa7aa8faa6013d3f3894394",
+    "policy": "98294eb225efbf2ead357bbdf7a1fd2fbcecf0f4a62a4b4bfb3fbc3bce0ecd7a"
+  },
+  "index_files": {
+    "chunks.jsonl": "e43b76c3d76cc0784b3dfca342ad63e1d0d47f8d4a2ced19aecef70e62b13e54",
+    "documents.jsonl": "0a96a3b116a9724384bfad55e1eabd1d31f1eecab83723c324f532f0ddec80d7",
+    "graph/graph.npz": "ac22741b31c9f4e85c4551f421224ec408c6d89d7aba130a1c948aef978fdb66",
+    "graph/graph_edges.jsonl": "1200a88039161af4b7c902b8a2f98b126c5d354bb4cc521b1d0326d6ef3080df",
+    "graph/graph_meta.json": "6cc80e6548f9dea912a39de0ad8553b5efeb5368fbbd46638e1d57d1bbc543ec",
+    "graph/graph_nodes.jsonl": "f3b1a9ce34300fe8f8a01459f96a5d6a79eaf8aab41d1f16896bd45fb59af39c",
+    "manifest.json": "f50d4617a69d6dc483ec3574cc78664223610ea5eb0f6e78fef64f013b5338b2",
+    "mentions.jsonl": "61db93b11271e395998ae3f04cece7c5c11093afc448310191e0ce403da82066",
+    "relations.jsonl": "e5fd1b2c2802f605f6abd01876ac0ff65c7f742b7495dd79100d0ee872439ab8"
+  },
+  "legacy_commit": "ec258f76c91d4a4e0874ba61cbc1930ac6609c91",
+  "model": {
+    "dtype": "bfloat16",
+    "enable_thinking": false,
+    "repo": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+  },
+  "profile": "sys-2wiki-clean-search-gap-followup-v1",
+  "prompts": {
+    "followup": "dda37a38c1ab72ee377777f5c865d9e73e2b1481f8e3924b2d389f1da25e1742",
+    "main": "8f74474d15e3c2db1600edbe35644502d6c6c408a1f72a1a711cc29131983e68"
+  },
+  "reader": {
+    "base_url": "https://api.deepseek.com",
+    "max_retries": 0,
+    "max_tokens": 1600,
+    "model": "deepseek-flash",
+    "seed": 42,
+    "temperature": 0.0,
+    "thinking": "disabled",
+    "timeout_seconds": 50
+  },
+  "retrieval": {
+    "backend": "clean_v36_bm25_ppr_v1",
+    "followup_k": 3,
+    "initial_k": 6,
+    "ranking_pool": 12
+  },
+  "sampling": {
+    "detokenize": false,
+    "frequency_penalty": 0,
+    "ignore_eos": false,
+    "logprobs": 0,
+    "min_p": 0,
+    "min_tokens": 0,
+    "n": 1,
+    "presence_penalty": 0,
+    "repetition_penalty": 1,
+    "stop": [],
+    "stop_token_ids": [
+      248044
+    ],
+    "temperature": 1,
+    "top_k": -1,
+    "top_p": 1
+  },
+  "snapshot": "s_7cbadc82d357e2d3719ac40cc1e3d44568717c6c439a8e51c05ee3a3a6f772da"
+}

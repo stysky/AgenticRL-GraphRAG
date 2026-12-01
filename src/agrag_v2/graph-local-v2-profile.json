@@ -1,0 +1,116 @@
+{
+  "schema_version": "graph-local-v2-profile/1.0.0",
+  "backend_id": "graph_local_v2",
+  "design_status": "fixed_implementation_not_executed",
+  "encoder": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "dimensions": 384,
+    "dtype": "float32",
+    "pooling": "cls",
+    "normalize": "l2",
+    "query_instruction": "Represent this sentence for searching relevant passages: ",
+    "max_input_tokens_with_specials": 512,
+    "fact_instruction": null,
+    "representation_version": "source-triple-spaces/1.0.0",
+    "fact_overlength": "skip_embedding_keep_source_and_graph"
+  },
+  "facts": {
+    "top_k": 5,
+    "candidate_domain": "CaseView_only",
+    "dedup_key": [
+      "paragraph_id",
+      "field_norm(subject.surface)",
+      "field_norm(relation)",
+      "field_norm(object.surface)"
+    ],
+    "score": "frozen_query_fact_dot_fp64",
+    "sort": [
+      "-round(score,8)",
+      "min_source_idx",
+      "fact_id"
+    ],
+    "truth_threshold": null
+  },
+  "graph": {
+    "topology": "existing_v2_P_A_mention_assertion",
+    "edge_weight": 1.0,
+    "shared_name_max_case_df": 4,
+    "entity_seed_max": 5,
+    "entity_seed_score": "mean_reciprocal_selected_fact_rank",
+    "entity_seed_sort": [
+      "-round(score,12)",
+      "stable_node_id"
+    ],
+    "seed_eligibility": "shareable_bucket_and_component_has_at_least_2_distinct_paragraphs",
+    "entity_mass": 0.8,
+    "passage_mass": 0.2,
+    "passage_reset": "normalized_reciprocal_dense_rank_all_paragraphs",
+    "restart_probability": 0.5,
+    "iterations": 20,
+    "precision": "float64",
+    "accumulation": "math.fsum_stable_node_order",
+    "mass_error_limit": 1e-12,
+    "dangling": "reset_distribution",
+    "graph_output_scope": "paragraphs_reachable_from_selected_entity_seeds",
+    "graph_sort": [
+      "-round(ppr_score,12)",
+      "min_source_idx",
+      "paragraph_id"
+    ]
+  },
+  "selection": {
+    "pattern": [
+      "D",
+      "D",
+      "G"
+    ],
+    "unit_before_expansion": "unique_physical_paragraph",
+    "normal_expansion": "selection_rank_then_source_idx",
+    "same_physical_order_as_dense": "copy_original_dense_occurrence_order",
+    "fallback": "copy_original_dense_occurrence_order",
+    "candidate_k_agentic": 3,
+    "candidate_k_static": 12,
+    "top_k_unit": "occurrence",
+    "packing_order": "fixed_topk_then_physical_dedup_then_whole_text",
+    "refill_outside_topk": false
+  },
+  "limits": {
+    "visible_occurrences": 64,
+    "graph_records": 4096,
+    "graph_record_bytes": 4194304,
+    "graph_nodes": 1024,
+    "graph_directed_arcs": 4096,
+    "fact_rows_per_case": 4096,
+    "context_tokens": 8192,
+    "evidence_tokens": 4096,
+    "observation_tokens": 4224,
+    "search_calls": 4,
+    "decision_turns": 6,
+    "max_new_tokens_each": 256,
+    "max_generated_tokens_total": 1536,
+    "final_reserve_tokens": 256,
+    "max_delivered_unique_paragraphs": 12,
+    "online_hidden_llm_calls": 0
+  },
+  "comparison": {
+    "control_id": "fact_direct_control_v1",
+    "control_source_score": "max_reciprocal_selected_fact_rank",
+    "control_pattern": [
+      "D",
+      "D",
+      "T"
+    ],
+    "production_default_until_task_gate": "dense_text_v1",
+    "legacy_graph_unchanged": "graph_local_v1"
+  },
+  "scope": {
+    "same_raw_snapshot": true,
+    "new_fact_sidecar": true,
+    "new_openie": false,
+    "new_gpu_authorized_by_design": false,
+    "new_paid_api_authorized_by_design": false,
+    "training": false,
+    "sealed_data": false
+  }
+}
