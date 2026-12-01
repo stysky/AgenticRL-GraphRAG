@@ -1,4 +1,4 @@
-# GraphSR-RL｜预算约束的图检索 Agent 与搜索策略强化学习
+# GraphSR：面向多跳问答的 AgenticRL 搜索与停止决策系统
 
 **GraphSR** 取自 **Graph Search–Read**。系统让两个模块分工处理多跳问答。Qwen 决定还缺什么、要查什么、何时停。作答链读取本回合累计交付的原文，给出答案和可追溯引用，或在判断证据不足时拒答。默认 Qwen 搜索策略加载第 165 批 GRPO 的 LoRA 检查点。本仓库发布这套推理运行时和 CPU Demo。
 
